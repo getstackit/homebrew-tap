@@ -5,21 +5,21 @@
 class StackitServer < Formula
   desc "Server for stackit web UI and API"
   homepage "https://github.com/getstackit/stackit"
-  version "0.30.3"
+  version "0.30.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/getstackit/stackit/releases/download/v0.30.3/stackit-server_Darwin_x86_64.tar.gz"
-      sha256 "e45dcd1f4802c990592d9ef3d0ae3d1ed5f86f447bcbf4de6d7b3de8b737adbc"
+      url "https://github.com/getstackit/stackit/releases/download/v0.30.4/stackit-server_Darwin_x86_64.tar.gz"
+      sha256 "15f78c4f6dba495b2bab42b1eabd1de7535e54ffd1c276854a940499b189bcdb"
 
       define_method(:install) do
         bin.install "stackit-server"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/getstackit/stackit/releases/download/v0.30.3/stackit-server_Darwin_arm64.tar.gz"
-      sha256 "2808c84cec31878d1cf7cd71d34a3e04754021cd9f4c7c5661931ab604172eb3"
+      url "https://github.com/getstackit/stackit/releases/download/v0.30.4/stackit-server_Darwin_arm64.tar.gz"
+      sha256 "f93f1e2d2b269eb5b54d505b3aeca7cfb0c98dae651d3cf77aebb97269037dc4"
 
       define_method(:install) do
         bin.install "stackit-server"
@@ -29,15 +29,15 @@ class StackitServer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/getstackit/stackit/releases/download/v0.30.3/stackit-server_Linux_x86_64.tar.gz"
-      sha256 "fe8547e3c208744b42e418291097589b973a2ef0f9c4f6245433ad6109eabd4b"
+      url "https://github.com/getstackit/stackit/releases/download/v0.30.4/stackit-server_Linux_x86_64.tar.gz"
+      sha256 "0bafbd120ca7663d296f01e6d3a3d0dcf9d40553a8355529f57d08e7d865702f"
       define_method(:install) do
         bin.install "stackit-server"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/getstackit/stackit/releases/download/v0.30.3/stackit-server_Linux_arm64.tar.gz"
-      sha256 "6a203573ebe7d1eaa4bae044e556759ddeaa65ef9a844e0be4cd2e19e26a6e35"
+      url "https://github.com/getstackit/stackit/releases/download/v0.30.4/stackit-server_Linux_arm64.tar.gz"
+      sha256 "6acd5a127e36c08ec58f669f53a72bf53a8560f22f5a9be9044523b69d7869cc"
       define_method(:install) do
         bin.install "stackit-server"
       end
