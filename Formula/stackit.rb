@@ -5,13 +5,13 @@
 class Stackit < Formula
   desc "Command-line tool for managing stacked changes in Git"
   homepage "https://github.com/getstackit/stackit"
-  version "0.30.4"
+  version "0.31.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/getstackit/stackit/releases/download/v0.30.4/stackit_Darwin_x86_64.tar.gz"
-      sha256 "4416f1272f326815fd5b6532587204fcfd04fcefa5c515232f1bbd3173121aa9"
+      url "https://github.com/getstackit/stackit/releases/download/v0.31.0/stackit_Darwin_x86_64.tar.gz"
+      sha256 "c1b239775af54eab829ff85dd5b0f7a9454f2010dda3d17cf67c67ec381677c5"
 
       define_method(:install) do
         bin.install "stackit"
@@ -19,8 +19,8 @@ class Stackit < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/getstackit/stackit/releases/download/v0.30.4/stackit_Darwin_arm64.tar.gz"
-      sha256 "773fcd93f4e07c9a69a2593d757cf2ee316f1cf4ec649eae19842b63a801528b"
+      url "https://github.com/getstackit/stackit/releases/download/v0.31.0/stackit_Darwin_arm64.tar.gz"
+      sha256 "bb3fc69510d49894cf0274e14b90e3dcf18ec67e8c028dfeb118239adafc63fe"
 
       define_method(:install) do
         bin.install "stackit"
@@ -31,16 +31,16 @@ class Stackit < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/getstackit/stackit/releases/download/v0.30.4/stackit_Linux_x86_64.tar.gz"
-      sha256 "cdc9221047d245d13a8fdd6f9e3d7960dc8642ba4cf1fa2ddb7eb642f60513ab"
+      url "https://github.com/getstackit/stackit/releases/download/v0.31.0/stackit_Linux_x86_64.tar.gz"
+      sha256 "0eec3673a9c6cca8a66c92dc6e6ec60f69adf4e5d597a84ab6fd35f11b5b9559"
       define_method(:install) do
         bin.install "stackit"
         bin.install_symlink "stackit" => "st"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/getstackit/stackit/releases/download/v0.30.4/stackit_Linux_arm64.tar.gz"
-      sha256 "2dd7886a762062e4d78d83c796192385ec789fded080ccbec506eb0b6b594846"
+      url "https://github.com/getstackit/stackit/releases/download/v0.31.0/stackit_Linux_arm64.tar.gz"
+      sha256 "4ec9cbc9206e2097d0e5b9de0979db3dc89a8da431c2275602c826153a2c014c"
       define_method(:install) do
         bin.install "stackit"
         bin.install_symlink "stackit" => "st"
