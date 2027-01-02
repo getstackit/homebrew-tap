@@ -2,28 +2,28 @@
 class Trib < Formula
   desc "Check, land and release changes with Git"
   homepage "https://github.com/getstackit/trib"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/getstackit/trib/releases/download/v0.4.0/trib-0.4.0-darwin-arm64.tar.gz"
-      sha256 "52a51987fad7cd7003c0ccda6a9c02e32b902286f26279393f1527780927d4df"
+      url "https://github.com/getstackit/trib/releases/download/v0.5.0/trib-0.5.0-darwin-arm64.tar.gz"
+      sha256 "17a93627649fdcfc1782567a564f265dbca336331984747aad39123eae8be569"
     end
     on_intel do
-      url "https://github.com/getstackit/trib/releases/download/v0.4.0/trib-0.4.0-darwin-amd64.tar.gz"
-      sha256 "9ef1293fb66981c066d30950c295448878a66bfe9d85caa614242725f60d7740"
+      url "https://github.com/getstackit/trib/releases/download/v0.5.0/trib-0.5.0-darwin-amd64.tar.gz"
+      sha256 "e347ca8f5d5204fd21762fea3ab48488643009a1f01efe438d0e25834b72bdb3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getstackit/trib/releases/download/v0.4.0/trib-0.4.0-linux-arm64.tar.gz"
-      sha256 "b95a118c2d5655e26eaf773d94bc4022f689c0d343fb279146568abf4b687857"
+      url "https://github.com/getstackit/trib/releases/download/v0.5.0/trib-0.5.0-linux-arm64.tar.gz"
+      sha256 "8b4c8af5fc47feb376f56f3924048142195a5da6dcba0dc1e67c0c04bd8d49a7"
     end
     on_intel do
-      url "https://github.com/getstackit/trib/releases/download/v0.4.0/trib-0.4.0-linux-amd64.tar.gz"
-      sha256 "dc115d976f07912870e37c247cbcd2248cf07d50c7a7ad47b55d4ab31ee6a3ab"
+      url "https://github.com/getstackit/trib/releases/download/v0.5.0/trib-0.5.0-linux-amd64.tar.gz"
+      sha256 "47a2cdd41f53fc3ff556f43d6eeb1403dfa7735db3eea3bcd877f401e8155865"
     end
   end
 
@@ -32,7 +32,7 @@ class Trib < Formula
   end
 
   test do
-    assert_equal "trib v0.4.0", shell_output("#{bin}/trib --version").strip
+    assert_equal "trib v0.5.0", shell_output("#{bin}/trib --version").strip
     assert_predicate bin/"trib-deploy-github-release", :executable?
   end
 end
